@@ -1,0 +1,17 @@
+{
+  "name": "SIGAP — Sistem Informasi Guru & Administrasi Pembelajaran",
+  "short_name": "SIGAP",
+  "description": "Jadwal pelajaran anti bentrok dan administrasi SMPN 2 Paringin",
+  "lang": "id",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f5fa",
+  "theme_color": "#0b2350",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
